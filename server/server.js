@@ -8,7 +8,7 @@ const app = express();
 const port = process.env.PORT || 5000;
 
 app.get('/',(req,res)=>{
-    res.send("<h1> welcome to server</h1>")
+    res.send(" welcome to server")
 })
 
 app.use(express.json())
